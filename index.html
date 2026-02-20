@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Category Selection Screen -->
+        <div id="categoryScreen" class="screen">
+            <div class="start-content">
+                <h1>🎯 Quiz Master</h1>
+                <p>Select a category to start</p>
+                
+                <div class="categories">
+                    <div class="category-section">
+                        <h3>💻 Technical</h3>
+                        <button class="category-btn" data-category="coding">Coding</button>
+                        <button class="category-btn" data-category="dsa">DSA</button>
+                        <button class="category-btn" data-category="webdev">Web Development</button>
+                    </div>
+                    
+                    <div class="category-section">
+                        <h3>🤖 AI / ML</h3>
+                        <button class="category-btn" data-category="ai">AI Basics</button>
+                        <button class="category-btn" data-category="ml">ML Concepts</button>
+                        <button class="category-btn" data-category="tools">AI Tools</button>
+                    </div>
+                    
+                    <div class="category-section">
+                        <h3>🎬 Non-Technical</h3>
+                        <button class="category-btn" data-category="movies">Movies</button>
+                        <button class="category-btn" data-category="fun">Fun Facts</button>
+                        <button class="category-btn" data-category="gk">General Knowledge</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quizScreen" class="screen hidden">
+            <div class="quiz-header">
+                <div class="category-badge" id="categoryBadge">Category</div>
+                <div class="progress-container">
+                    <div id="progressBar" class="progress-bar"></div>
+                </div>
+                <p id="questionNumber" class="question-number">Question 1 of 10</p>
+            </div>
+            
+            <div class="quiz-content">
+                <h2 id="question" class="question">Question will appear here</h2>
+                <div id="options" class="options"></div>
+            </div>
+            
+            <div class="quiz-navigation">
+                <button id="prevBtn" class="btn-secondary" disabled>Previous</button>
+                <button id="nextBtn" class="btn-primary" disabled>Next Question</button>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="resultScreen" class="screen hidden">
+            <div class="result-content">
+                <h1>🎊 Quiz Completed!</h1>
+                <div class="score-display">
+                    <p>Your Score</p>
+                    <h2><span id="score">0</span> / <span id="totalQuestions">10</span></h2>
+                    <p class="percentage" id="percentage">0%</p>
+                </div>
+                <p id="resultMessage" class="result-message">Great job!</p>
+                <div class="result-buttons">
+                    <button id="restartBtn" class="btn-primary">Restart Quiz</button>
+                    <button id="changeCategoryBtn" class="btn-secondary">Change Category</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
